@@ -35,3 +35,10 @@ This project demonstrates how to capture and analyze network traffic using Wires
 
 ## Pictures
 
+![](./2.jpg)
+![](./6.jpg)
+## wireshark on Kali linux
+
+![](./3.jpg)
+![](./7.jpg)
+## wireshark on windows 10
